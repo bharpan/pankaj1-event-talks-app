@@ -1,0 +1,15 @@
+{
+  "name": "tech-event-server",
+  "version": "1.0.0",
+  "description": "Node.js backend for a 1-day tech event schedule",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
